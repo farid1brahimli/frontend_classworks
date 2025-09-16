@@ -1,0 +1,186 @@
+div.first-task p:first-child {
+    color: blue;
+    background-color: red;
+}
+
+div.first-task p:nth-child(2) {
+    color: red;
+    background-color: aqua;
+    text-align: center;
+}
+
+div.first-task p:last-child {
+    color: green;
+    background-color: yellow;
+    text-align: right;
+}
+
+div.second-task p:first-child {
+    background-color: blue;
+}
+
+div.second-task p:nth-child(2) {
+    background-color: red;
+}
+
+div.second-task p:last-child {
+    background-color: green;
+}
+
+div.second-task p {
+    text-align: center;
+}
+
+
+.third-task div {
+    display: inline;
+    color: white;
+    border: solid black 3px;
+    padding: 10px 5px;
+}
+
+.blue {
+
+    background-color: blue;
+
+}
+
+.red {
+
+    background-color: red;
+
+}
+
+.green {
+
+    background-color: green;
+}
+
+.fourth-task a{
+    text-decoration: none;
+    color: white;
+    border: solid black 3px;
+    border-radius: 10px;
+    padding: 10px 5px;
+}
+.yt{
+    background-color: red;
+}
+.fb{
+    background-color: blue;
+}
+.in{
+    background-color: violet;
+}
+.bl{
+    color: blue;
+}
+.r{
+    color: red;
+}
+.grn{
+    color: green;
+}
+
+
+.first-line{
+    background-color:aqua ;
+}
+.first-line p:last-child{
+    text-align: right;
+}
+.second-line{
+    background-color: grey;
+}
+.second-line p:first-child{
+    text-align: right;
+    color: blue;
+}
+.second-line p:last-child{
+    color: orange;
+}
+.third-line{
+    background-color: orange;
+}
+.third-line p{
+    text-shadow:  5px 0 10px black;
+}
+.third-line p:first-child{
+    text-align: right;
+    color: blue;
+}
+.third-line p:last-child{
+    color: orangered;
+}
+
+.seventh-task{
+    width: 200px;
+    padding: 10px 0;
+    border: 3px solid black;
+}
+.seventh-task p{
+    padding:10px 0;
+    border-radius: 20px;
+}
+.seventh-task p:first-child{
+    background-color:red ;
+}
+.seventh-task p:nth-child(2){
+    background-color: green;
+}
+.seventh-task p:nth-child(3){
+    background-color: blue;
+}
+.seventh-task p:last-child{
+    background-color: yellow;
+}
+
+table.country thead th{
+    border-radius: 10px;
+    color: darkred;
+    text-shadow:  5px 0 5px black;
+
+}
+
+.aqua-p{
+    font-size: 50px;
+    background-color: aqua;
+    text-shadow: 5px 8px 0 red;
+    text-align: center  ;
+}
+.red-p{
+    background-color: red;
+}
+.green-p{
+    color: white;
+    background-color: green;
+    text-shadow: 3px 2px 0 black;
+
+}
+.tenth-task{
+    border: 3px solid black;
+    width: 200px;
+}
+.tenth-task p{
+    padding: 5 15px;
+    border-radius: 15px;
+    color: white;
+}
+.tenth-task p:first-child{
+    background-color: green;
+    text-decoration:underline;
+}
+.tenth-task p:nth-child(2){
+    background-color: red;
+    text-decoration: line-through;
+}
+.tenth-task p:last-child{
+    border: 2px solid black;
+    background-color: darkgray;
+    text-align: center;
+}
+
+.last-task table tbody tr:nth-child(2n){
+    background-color: rgb(236, 234, 234);
+}
+

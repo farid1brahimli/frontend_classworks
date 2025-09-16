@@ -1,0 +1,43 @@
+/* .first{
+    color: blue;
+}
+.second{
+    color: red;
+    text-align: center;
+}
+.third{
+    color: green;
+    text-align: right;
+} */
+ /* -----------------------------------------------------
+.title {
+    font-size: 26px;
+    color: blue;
+  }
+  .main-info {
+    color: darkgrey;
+  }
+  .additional-info {
+    font-style: italic;
+  }
+  .date {
+    font-size: 11px;
+  } */
+   li:first-child{
+    color: blue;
+   }
+   li:nth-child(2){
+    color: orange;
+   }
+   li:last-child{
+    color: red;
+   }
+   li:nth-child(3){
+    color: green;
+   }
+   li:nth-child(4){
+    color: magenta;
+   }
+   li:hover{
+    color: black;
+   }

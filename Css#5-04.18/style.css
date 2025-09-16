@@ -1,0 +1,8 @@
+.main{
+    background-color: cornsilk;
+    margin: 50px;
+    padding: 20px 30px;
+    width: 300px;
+    box-sizing: border-box;
+    border: 2px solid black;
+}

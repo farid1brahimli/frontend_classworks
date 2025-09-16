@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "Montserrat", sans-serif;
+}
+
+.box {
+    width: 500px;
+    height: 100vh;
+    margin: auto;
+    border: 1px solid grey;
+    border-radius: 20px;
+}
+
+img {
+    width: 400px;
+    /* height: 100%; */
+    padding-top: 60px;
+    margin: 0 calc((100% - 400px)/2);
+}
+
+.text {
+    color: grey;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+span {
+    margin-right: 20px;
+}
+
+.price {
+    margin-left: 80px;
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+}
+
+.price_half {
+    padding: 7px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    color: grey;
+}
+
+.button {
+    padding: 35px;
+    border: 1px solid grey;
+    border-radius: 20px;
+    color: black;
+    width: 85%;
+    margin: 20px auto;
+    font-size: 22px;
+    text-align: center;
+}
+.history{
+    width: 400px;
+    height: 70vh;
+}
+.second{
+    background-color: whitesmoke;
+    height: 100vh;
+
+}
+.homo{
+    margin: 50px auto;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+} 
+.buy_book{
+    padding: 15px;
+    background-color: green;
+    color: white;
+    border: 2px solid grey;
+    border-radius: 20px;
+    width: 175px;
+    margin: auto;
+    text-align: center;
+    font-size: 25px;
+}
+.container{
+    width: 800px;
+    height: 600px;
+    padding: 30px;
+    border: 1px solid black;
+    margin: auto;
+}
+.container h3, h1, p{
+    text-align: center;
+    margin-top: 30px;
+}
+a{
+    display:block;
+    margin-top: 20px;
+    text-align: center;
+}
+.comp{
+    width: 600px;
+    padding-top: 30px;
+    margin: 0 calc((100% - 600px)/2);
+
+}
